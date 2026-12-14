@@ -69,9 +69,9 @@ if [[ ! -f $atlas_fpath ]]; then
     exit 0
 fi
 
-# The subject atlas must have all 54 regions. ~20 subjects were warped with the
-# older 32-region (pre-prefrontal) atlas; their connectomes are dropped by the
-# analysis notebook, so skip them here rather than burn ~10 h of tckgen.
+# The subject atlas must have all 54 regions (older runs may have fewer);
+# skip here rather than burn ~10 h of tckgen on a connectome the analysis
+# notebook would drop anyway.
 n_labels=$(mrstats -output max "$atlas_fpath" 2>/dev/null | tr -d '[:space:]')
 if [[ "$n_labels" != "54" ]]; then
     echo "  SKIP: subject atlas has ${n_labels:-?} regions, expected 54 (re-run applywarp_atlas with the 54-region atlas)"
@@ -128,9 +128,8 @@ tck2connectome $tck_fpath \
 
 # ---- 5. per-edge streamlines ----------------------------------------
 echo "  connectome2tck ..."
-# -nodes restricts extraction to edges touching a striatal node (1-8), dropping
-# the cortex-cortex/visual edges nothing here uses (was 2862 files / 5.2 GB per
-# subject unrestricted; see LUT for label numbers).
+# -nodes restricts extraction to edges touching a striatal node (1-8);
+# unrestricted this is ~2862 files / 5.2 GB per subject.
 connectome2tck $tck_fpath \
   $assignments \
   ${conn_dir}/${sl_base}${opt_desc}_edge- \

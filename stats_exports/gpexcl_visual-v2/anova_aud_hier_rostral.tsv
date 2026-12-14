@@ -1,0 +1,4 @@
+source	F	df_num	df_den	p	p_gg	np2	eps	stat_str
+Hierarchy	376.51	3	288	p < .001	p < .001	0.797	0.667	F(2.00, 192.01) = 376.51, p < .001 (GG ε=0.67), ηp² = .80
+Rostral_Caudal	962.19	1	96	p < .001	p < .001	0.909	1.000	F(1, 96) = 962.19, p < .001, ηp² = .91
+Hierarchy * Rostral_Caudal	510.73	3	288	p < .001	p < .001	0.842	0.611	F(1.83, 175.91) = 510.73, p < .001 (GG ε=0.61), ηp² = .84

@@ -1,0 +1,4 @@
+source	F	df_num	df_den	p	p_gg	np2	eps	stat_str
+Cortex_ROI	309.61	7	672	p < .001	p < .001	0.763	0.337	F(2.36, 226.68) = 309.61, p < .001 (GG ε=0.34), ηp² = .76
+Caudate_Putamen	104.38	1	96	p < .001	p < .001	0.521	1.000	F(1, 96) = 104.38, p < .001, ηp² = .52
+Cortex_ROI * Caudate_Putamen	210.03	7	672	p < .001	p < .001	0.686	0.472	F(3.30, 316.98) = 210.03, p < .001 (GG ε=0.47), ηp² = .69
