@@ -1,8 +1,8 @@
 source	F	df_num	df_den	p	p_gg	np2	eps	stat_str
-Caudate_Putamen	3322.81	1.0	96.0	p < .001				F(1, 96) = 3322.81, p < .001
-Rostral_Caudal	545.41	1.0	96.0	p < .001				F(1, 96) = 545.41, p < .001
-Cortex_ROI	726.25	6.0	576.0	p < .001				F(6, 576) = 726.25, p < .001
-Caudate_Putamen:Rostral_Caudal	30.50	1.0	96.0	p < .001				F(1, 96) = 30.50, p < .001
-Caudate_Putamen:Cortex_ROI	481.19	6.0	576.0	p < .001				F(6, 576) = 481.19, p < .001
-Rostral_Caudal:Cortex_ROI	553.31	6.0	576.0	p < .001				F(6, 576) = 553.31, p < .001
-Caudate_Putamen:Rostral_Caudal:Cortex_ROI	38.61	6.0	576.0	p < .001				F(6, 576) = 38.61, p < .001
+Caudate_Putamen	3322.81	1.0	96.0	p < .001		0.972		F(1, 96) = 3322.81, p < .001, ηp² = .97
+Rostral_Caudal	545.41	1.0	96.0	p < .001		0.850		F(1, 96) = 545.41, p < .001, ηp² = .85
+Cortex_ROI	726.25	6.0	576.0	p < .001		0.883		F(6, 576) = 726.25, p < .001, ηp² = .88
+Caudate_Putamen:Rostral_Caudal	30.50	1.0	96.0	p < .001		0.241		F(1, 96) = 30.50, p < .001, ηp² = .24
+Caudate_Putamen:Cortex_ROI	481.19	6.0	576.0	p < .001		0.834		F(6, 576) = 481.19, p < .001, ηp² = .83
+Rostral_Caudal:Cortex_ROI	553.31	6.0	576.0	p < .001		0.852		F(6, 576) = 553.31, p < .001, ηp² = .85
+Caudate_Putamen:Rostral_Caudal:Cortex_ROI	38.61	6.0	576.0	p < .001		0.287		F(6, 576) = 38.61, p < .001, ηp² = .29

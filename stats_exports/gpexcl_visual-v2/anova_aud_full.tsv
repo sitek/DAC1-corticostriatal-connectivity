@@ -1,16 +1,16 @@
 source	F	df_num	df_den	p	p_gg	np2	eps	stat_str
-Caudate_Putamen	1511.15	1.0	96.0	p < .001				F(1, 96) = 1511.15, p < .001
-Rostral_Caudal	806.06	1.0	96.0	p < .001				F(1, 96) = 806.06, p < .001
-Cortex_ROI	434.57	6.0	576.0	p < .001				F(6, 576) = 434.57, p < .001
-hemisphere	0.83	1.0	96.0	p = .363				F(1, 96) = 0.83, p = .363
-Caudate_Putamen:Rostral_Caudal	763.34	1.0	96.0	p < .001				F(1, 96) = 763.34, p < .001
-Caudate_Putamen:Cortex_ROI	391.99	6.0	576.0	p < .001				F(6, 576) = 391.99, p < .001
-Rostral_Caudal:Cortex_ROI	293.56	6.0	576.0	p < .001				F(6, 576) = 293.56, p < .001
-Caudate_Putamen:hemisphere	5.19	1.0	96.0	p = .025				F(1, 96) = 5.19, p = .025
-Rostral_Caudal:hemisphere	3.91	1.0	96.0	p = .051				F(1, 96) = 3.91, p = .051
-Cortex_ROI:hemisphere	68.76	6.0	576.0	p < .001				F(6, 576) = 68.76, p < .001
-Caudate_Putamen:Rostral_Caudal:Cortex_ROI	325.71	6.0	576.0	p < .001				F(6, 576) = 325.71, p < .001
-Caudate_Putamen:Rostral_Caudal:hemisphere	7.50	1.0	96.0	p = .007				F(1, 96) = 7.50, p = .007
-Caudate_Putamen:Cortex_ROI:hemisphere	96.53	6.0	576.0	p < .001				F(6, 576) = 96.53, p < .001
-Rostral_Caudal:Cortex_ROI:hemisphere	31.79	6.0	576.0	p < .001				F(6, 576) = 31.79, p < .001
-Caudate_Putamen:Rostral_Caudal:Cortex_ROI:hemisphere	36.09	6.0	576.0	p < .001				F(6, 576) = 36.09, p < .001
+Caudate_Putamen	1511.15	1.0	96.0	p < .001		0.940		F(1, 96) = 1511.15, p < .001, ηp² = .94
+Rostral_Caudal	806.06	1.0	96.0	p < .001		0.894		F(1, 96) = 806.06, p < .001, ηp² = .89
+Cortex_ROI	434.57	6.0	576.0	p < .001		0.819		F(6, 576) = 434.57, p < .001, ηp² = .82
+hemisphere	0.83	1.0	96.0	p = .363		0.009		F(1, 96) = 0.83, p = .363, ηp² = .01
+Caudate_Putamen:Rostral_Caudal	763.34	1.0	96.0	p < .001		0.888		F(1, 96) = 763.34, p < .001, ηp² = .89
+Caudate_Putamen:Cortex_ROI	391.99	6.0	576.0	p < .001		0.803		F(6, 576) = 391.99, p < .001, ηp² = .80
+Rostral_Caudal:Cortex_ROI	293.56	6.0	576.0	p < .001		0.754		F(6, 576) = 293.56, p < .001, ηp² = .75
+Caudate_Putamen:hemisphere	5.19	1.0	96.0	p = .025		0.051		F(1, 96) = 5.19, p = .025, ηp² = .05
+Rostral_Caudal:hemisphere	3.91	1.0	96.0	p = .051		0.039		F(1, 96) = 3.91, p = .051, ηp² = .04
+Cortex_ROI:hemisphere	68.76	6.0	576.0	p < .001		0.417		F(6, 576) = 68.76, p < .001, ηp² = .42
+Caudate_Putamen:Rostral_Caudal:Cortex_ROI	325.71	6.0	576.0	p < .001		0.772		F(6, 576) = 325.71, p < .001, ηp² = .77
+Caudate_Putamen:Rostral_Caudal:hemisphere	7.50	1.0	96.0	p = .007		0.072		F(1, 96) = 7.50, p = .007, ηp² = .07
+Caudate_Putamen:Cortex_ROI:hemisphere	96.53	6.0	576.0	p < .001		0.501		F(6, 576) = 96.53, p < .001, ηp² = .50
+Rostral_Caudal:Cortex_ROI:hemisphere	31.79	6.0	576.0	p < .001		0.249		F(6, 576) = 31.79, p < .001, ηp² = .25
+Caudate_Putamen:Rostral_Caudal:Cortex_ROI:hemisphere	36.09	6.0	576.0	p < .001		0.273		F(6, 576) = 36.09, p < .001, ηp² = .27

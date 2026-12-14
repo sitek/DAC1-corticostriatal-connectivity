@@ -1,8 +1,8 @@
 source	F	df_num	df_den	p	p_gg	np2	eps	stat_str
-Hierarchy	498.54	3.0	288.0	p < .001				F(3, 288) = 498.54, p < .001
-Caudate_Putamen	2412.76	1.0	96.0	p < .001				F(1, 96) = 2412.76, p < .001
-Rostral_Caudal	850.16	1.0	96.0	p < .001				F(1, 96) = 850.16, p < .001
-Hierarchy:Caudate_Putamen	99.54	3.0	288.0	p < .001				F(3, 288) = 99.54, p < .001
-Hierarchy:Rostral_Caudal	380.65	3.0	288.0	p < .001				F(3, 288) = 380.65, p < .001
-Caudate_Putamen:Rostral_Caudal	7.41	1.0	96.0	p = .008				F(1, 96) = 7.41, p = .008
-Hierarchy:Caudate_Putamen:Rostral_Caudal	141.25	3.0	288.0	p < .001				F(3, 288) = 141.25, p < .001
+Hierarchy	498.54	3.0	288.0	p < .001		0.839		F(3, 288) = 498.54, p < .001, ηp² = .84
+Caudate_Putamen	2412.76	1.0	96.0	p < .001		0.962		F(1, 96) = 2412.76, p < .001, ηp² = .96
+Rostral_Caudal	850.16	1.0	96.0	p < .001		0.899		F(1, 96) = 850.16, p < .001, ηp² = .90
+Hierarchy:Caudate_Putamen	99.54	3.0	288.0	p < .001		0.509		F(3, 288) = 99.54, p < .001, ηp² = .51
+Hierarchy:Rostral_Caudal	380.65	3.0	288.0	p < .001		0.799		F(3, 288) = 380.65, p < .001, ηp² = .80
+Caudate_Putamen:Rostral_Caudal	7.41	1.0	96.0	p = .008		0.072		F(1, 96) = 7.41, p = .008, ηp² = .07
+Hierarchy:Caudate_Putamen:Rostral_Caudal	141.25	3.0	288.0	p < .001		0.595		F(3, 288) = 141.25, p < .001, ηp² = .60

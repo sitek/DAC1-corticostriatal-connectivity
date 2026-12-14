@@ -1,8 +1,8 @@
 source	F	df_num	df_den	p	p_gg	np2	eps	stat_str
-Caudate_Putamen	443.39	1.0	96.0	p < .001				F(1, 96) = 443.39, p < .001
-Cortex_Category	1365.40	3.0	288.0	p < .001				F(3, 288) = 1365.40, p < .001
-hemisphere	22.96	1.0	96.0	p < .001				F(1, 96) = 22.96, p < .001
-Caudate_Putamen:Cortex_Category	402.23	3.0	288.0	p < .001				F(3, 288) = 402.23, p < .001
-Caudate_Putamen:hemisphere	9.46	1.0	96.0	p = .003				F(1, 96) = 9.46, p = .003
-Cortex_Category:hemisphere	83.22	3.0	288.0	p < .001				F(3, 288) = 83.22, p < .001
-Caudate_Putamen:Cortex_Category:hemisphere	2.35	3.0	288.0	p = .073				F(3, 288) = 2.35, p = .073
+Caudate_Putamen	443.39	1.0	96.0	p < .001		0.822		F(1, 96) = 443.39, p < .001, ηp² = .82
+Cortex_Category	1365.40	3.0	288.0	p < .001		0.934		F(3, 288) = 1365.40, p < .001, ηp² = .93
+hemisphere	22.96	1.0	96.0	p < .001		0.193		F(1, 96) = 22.96, p < .001, ηp² = .19
+Caudate_Putamen:Cortex_Category	402.23	3.0	288.0	p < .001		0.807		F(3, 288) = 402.23, p < .001, ηp² = .81
+Caudate_Putamen:hemisphere	9.46	1.0	96.0	p = .003		0.090		F(1, 96) = 9.46, p = .003, ηp² = .09
+Cortex_Category:hemisphere	83.22	3.0	288.0	p < .001		0.464		F(3, 288) = 83.22, p < .001, ηp² = .46
+Caudate_Putamen:Cortex_Category:hemisphere	2.35	3.0	288.0	p = .073		0.024		F(3, 288) = 2.35, p = .073, ηp² = .02
