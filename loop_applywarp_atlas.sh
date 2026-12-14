@@ -12,11 +12,9 @@
 # version (e.g. the v2 atlas, as run_v2_pipeline.sh exports them); unset
 # falls back to that script's own v1 defaults.
 #
-# Concurrency is enforced with `xargs -P`, same as loop_mrtrix3.sh -- the
-# previous version launched every subject's applywarp at once with a bare
-# `&`/`wait` loop. On 100 concurrent FSL warps that silently dropped output
-# for ~20 subjects with no error surfaced (their stdout/stderr went nowhere;
-# the only visible failures were the few with genuinely missing input).
+# Concurrency is enforced with `xargs -P`, same as loop_mrtrix3.sh -- launching
+# all subjects at once with a bare `&`/`wait` loop can silently drop output
+# under heavy FSL warp contention with no error surfaced.
 #
 # Each subject's output goes to logs/applywarp_atlas/<sub>.log (appended).
 # Re-running is safe: applywarp overwrites its own output, nothing else is

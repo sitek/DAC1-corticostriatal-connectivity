@@ -137,12 +137,9 @@ def export_anova(aov, label, out_dir='.', filename=None):
         t = t.reset_index()
         t.columns = ['source', 'F', 'df_num', 'df_den', 'p']
         t['p_gg'] = float('nan')
-        # AnovaRM doesn't report an effect size, but partial eta^2 is
-        # recoverable directly from F and its two df (no raw SS needed):
-        # np2 = (F * df_num) / (F * df_num + df_den). Previously left blank
-        # here while the pingouin branch below always filled it in, which is
-        # why effect sizes showed up for some ANOVA tables (2-way) but not
-        # others (3-/4-way AnovaRM).
+        # AnovaRM doesn't report an effect size; partial eta^2 is recoverable
+        # directly from F and its two df (no raw SS needed):
+        # np2 = (F * df_num) / (F * df_num + df_den).
         t['np2'] = (t['F'] * t['df_num']) / (t['F'] * t['df_num'] + t['df_den'])
         t['eps'] = float('nan')
     else:

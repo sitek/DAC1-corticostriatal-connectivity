@@ -5,10 +5,8 @@
 #   zsh loop_mrtrix3.sh <script.sh> [max_jobs]
 #
 # Notes
-#   - Concurrency is enforced with `xargs -P`. The previous `jobs -r | wc -l`
-#     guard did nothing in zsh: a builtin `jobs` inside a pipeline runs in a
-#     subshell that cannot see the parent's job table, so it always returned 0
-#     and every subject launched at once.
+#   - Concurrency is enforced with `xargs -P` (a `jobs -r | wc -l` guard does
+#     not work in zsh inside a pipeline subshell).
 #   - Each subject's output goes to  logs/<script>/<sub>.log  (appended).
 #   - A one-line pass/fail per subject is printed to stdout as they finish.
 #   - Re-running is safe: run_subject.sh skips subjects that already finished.
